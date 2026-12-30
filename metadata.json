@@ -1,0 +1,6 @@
+{
+  "name": "StickDirector",
+  "description": "Discover live internet trends and automatically direct, voice, animate, and save stickman videos with sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
